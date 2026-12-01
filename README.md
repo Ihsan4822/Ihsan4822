@@ -26,7 +26,7 @@ Right now my projects are private while they are in development. Public showcase
 
 ## Currently
 
-November 2026: shipping a live snooker scoring app and its marketing site, reviving a nostalgia YouTube channel, and an Upwork automation tool submitted to a hackathon. Details go public at launch.
+December 2026: building a free online tools library, an Upwork automation tool and a social media scheduler, with a snooker scoring app in private test and a nostalgia YouTube channel in revival. Details go public at launch.
 
 ## Connect
 
