@@ -8,7 +8,11 @@ By profession I am a Business Developer, helping software and design services re
 
 These days I build software products for small businesses using modern AI-assisted development, along with no-code and low-code tools where they fit. My home market is Pakistan, and that is where my products start, but my scope is international, the same direction as my business development work. My strength is the combination: business development tells me which problems are worth solving and who will pay for them, and building lets me turn that into working products instead of just plans.
 
-Right now my projects are private while they are in development. Public showcases will appear on this profile at launch.
+Most of my product projects are private while they are in development. Public showcases will appear on this profile at launch, alongside the open source work below.
+
+## What I am building
+
+- [Roman Urdu TTS Preprocessor](https://github.com/Ihsan4822/roman-urdu-tts-preprocessor): an open source library that prepares Roman Urdu script for voice models, with pronunciation rules, Urdu number words and phonetic English handling. Published December 2026.
 
 ## Tools I build with
 
@@ -26,7 +30,7 @@ Right now my projects are private while they are in development. Public showcase
 
 ## Currently
 
-December 2026: building a free online tools library, an Upwork automation tool and a social media scheduler, with a snooker scoring app in private test and a nostalgia YouTube channel in revival. Details go public at launch.
+January 2027: shipping product updates across a social media scheduler, an Upwork proposal tool, a free online tools library and a snooker scoring app, and I have published an open source Roman Urdu text to speech preprocessor. Details go public at launch.
 
 ## Connect
 
